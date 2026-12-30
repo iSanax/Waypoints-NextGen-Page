@@ -1,11 +1,9 @@
 <div style="background: #2d251d; border: 1px solid #6d5942; border-radius: 8px; color: #f7eddd; padding: 26px 24px; margin-bottom: 14px; text-align: center; position: relative; min-height: 245px;">
   <p style="margin: 0 0 10px 0;">
-    <span style="background: #d98324; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 12px; font-weight: bold; letter-spacing: 0.5px; padding: 5px 9px;">VERSION 2.2.0</span>
+    <span style="background: #d98324; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 12px; font-weight: bold; letter-spacing: 0.5px; padding: 5px 9px;">VERSION 2.2.3</span>
   </p>
   <h1 style="color: #ffffff; font-size: 34px; line-height: 1.15; margin: 0 0 10px 0;">Waypoints NextGen</h1>
-  <p style="color: #eadac3; font-size: 18px; line-height: 1.55; margin: 0 auto 16px auto; max-width: 760px;">
-    A clearer, faster and more personal waypoint experience for Vintage Story. Create useful map markers with a redesigned editor, more than 200 categorized icons, precise HEX colors and smart target suggestions.
-  </p>
+  <p style="color: #eadac3; font-size: 18px; line-height: 1.55; margin: 0 auto 16px auto; max-width: 760px;">A clearer, faster and more personal waypoint experience for Vintage Story. Create useful map markers with a redesigned editor, more than 200 categorized icons, precise HEX colors and smart target suggestions.</p>
   <p style="margin: 0;">
     <span style="background: #473a2d; border: 1px solid #7e674e; border-radius: 4px; color: #f7eddd; display: inline-block; margin: 3px; padding: 5px 9px;">Client-side</span>
     <span style="background: #473a2d; border: 1px solid #7e674e; border-radius: 4px; color: #f7eddd; display: inline-block; margin: 3px; padding: 5px 9px;">200+ icons</span>
@@ -23,16 +21,17 @@
   <h2 style="color: #6f431b; margin: 0 0 12px 0;">Make every waypoint useful at a glance</h2>
   <div style="display: flex; align-items: flex-start; gap: 28px; flex-wrap: wrap;">
     <div style="flex: 1 1 600px; min-width: 300px;">
-      <p style="font-size: 16px; line-height: 1.6; margin: 0 0 12px 0;">
-        Waypoints NextGen expands the vanilla waypoint system without replacing the map itself. It focuses on the parts you use most: creating a marker, choosing its appearance and recognizing it later among many other points on the map.
-      </p>
+      <p style="font-size: 16px; line-height: 1.6; margin: 0 0 12px 0;">Waypoints NextGen expands the vanilla waypoint system without replacing the map itself. It focuses on the parts you use most: creating a marker, choosing its appearance and recognizing it later among many other points on the map.</p>
       <ul style="line-height: 1.7; margin: 0; padding-left: 22px;">
-        <li><strong>Redesigned Add and Edit windows</strong> with the same clear workflow in both views.</li>
-        <li><strong>More than 200 SVG icons</strong> organized into categories for faster browsing.</li>
-        <li><strong>Advanced color picker</strong> with HEX input, curated defaults and a persistent custom palette.</li>
-        <li><strong>Sharper map rendering</strong> with high-resolution caching and configurable outlines.</li>
-        <li><strong>Independent scaling</strong> for waypoint icons and the player marker.</li>
-        <li><strong>Vanilla and modded icons together</strong> in one categorized picker.</li>
+        <li>Redesigned Add and Edit windows with the same clear workflow in both views.</li>
+        <li>More than 200 SVG icons organized into categories for faster browsing, alongside new icons.</li>
+        <li>Vanilla and modded icons together in one categorized picker.</li>
+        <li>Advanced color picker with HSV selection, HEX text input, curated defaults, and a persistent custom palette of favorite colors.</li>
+        <li>Sharper map rendering with high-resolution caching (up to 64x64 icon resolution, up from 16x16) and configurable outlines.</li>
+        <li>Independent scaling for waypoint icons and the player marker, plus custom icon sizes.</li>
+        <li>Icon borders and readability: add and customize borders rendered once for low RAM and CPU/GPU overhead, with automatic contrast adjustment so dark colors (such as black) stay readable.</li>
+        <li>Player marker layering: optional toggle to render the player icon above waypoint icons.</li>
+        <li>Configurable defaults: override default slider values to match your preferences.</li>
       </ul>
     </div>
     <div style="flex: 0 1 530px; min-width: 300px; text-align: center;">
@@ -41,11 +40,19 @@
   </div>
 </div>
 
+<div style="background: #e8f3e8; border: 1px solid #b9d5b9; border-radius: 8px; color: #223022; padding: 20px 24px; margin-bottom: 14px;">
+  <h2 style="color: #315d33; margin: 0 0 10px 0;">Keybinds</h2>
+  <p style="font-size: 16px; line-height: 1.6; margin: 0 0 12px 0;">Quick shortcuts for placing markers and adjusting mod settings without opening the full map menu.</p>
+  <div style="background: #ffffff; border-left: 4px solid #477a49; border-radius: 4px; margin: 12px 0 0 0; padding: 12px 15px;">
+    <p style="margin: 0 0 6px 0;"><strong>V</strong> - opens the Add Waypoint GUI and automatically fills in the name and position based on the block or entity you are looking at.</p>
+    <p style="margin: 0 0 6px 0;"><strong>Shift + V</strong> - opens the Add Waypoint GUI without auto-fill (manual mode).</p>
+    <p style="margin: 0;"><strong>Ctrl + Shift + V</strong> - opens a GUI for quick settings adjustments.</p>
+  </div>
+</div>
+
 <div style="background: #f3eee5; border: 1px solid #d7c8b4; border-radius: 8px; color: #2c251e; padding: 20px 24px; margin-bottom: 14px;">
   <h2 style="color: #6f431b; margin: 0 0 10px 0;">A waypoint editor built for choice</h2>
-  <p style="font-size: 16px; line-height: 1.6; margin: 0 0 12px 0;">
-    The icon and color pickers are part of the waypoint window, so the result is visible while you edit it. Categories keep large icon collections manageable, while the live preview shows the selected icon, fill color and outline before you save.
-  </p>
+  <p style="font-size: 16px; line-height: 1.6; margin: 0 0 12px 0;">The icon and color pickers are part of the waypoint window, so the result is visible while you edit it. Categories keep large icon collections manageable, while the live preview shows the selected icon, fill color and outline before you save.</p>
   <ul style="line-height: 1.7; margin: 0; padding-left: 22px;">
     <li>The last icon category is remembered between sessions.</li>
     <li>Your recent manual waypoint name, icon and color are restored when no target profile applies.</li>
@@ -57,52 +64,37 @@
 
 <div style="background: #e7edf3; border: 1px solid #bdcbd8; border-radius: 8px; color: #202a33; padding: 20px 24px; margin-bottom: 14px;">
   <h2 style="color: #315776; margin: 0 0 10px 0;">Readable icons at every map scale</h2>
-  <p style="font-size: 16px; line-height: 1.6; margin: 0 0 14px 0;">
-    High-resolution icon caching keeps SVG artwork crisp, while automatically generated underlays and outlines help light, dark and open-shaped icons remain visible over the world map. Outline thickness and icon scale can be adjusted independently, and the player marker can be kept above waypoint icons.
-  </p>
+  <p style="font-size: 16px; line-height: 1.6; margin: 0 0 14px 0;">High-resolution icon caching keeps SVG artwork crisp, while automatically generated underlays and outlines help light, dark and open-shaped icons remain visible over the world map. Outline thickness and icon scale can be adjusted independently, and the player marker can be kept above waypoint icons.</p>
   <div style="text-align: center;">
-    <img style="border-color: #879aab; height: auto; max-width: 100%; border-radius: 4px; margin: 0px auto 0px auto;" src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/legacy/wng_2.1.0_autoContrast.gif?raw=true" alt="Automatic icon contrast and outline on the world map" width="500" height="357" />
-    <img style="border-color: #879aab; height: auto; max-width: 100%; border-radius: 4px; margin: 0px auto 0px auto;" src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/legacy/wng_2.1.0_playerIcon.gif?raw=true" alt="Player icon rendering above waypoint markers" width="635" height="357" />
+    <img style="border-color: #879aab; height: auto; max-width: 100%; border-radius: 4px; margin: 0 auto;" src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/legacy/wng_2.1.0_autoContrast.gif?raw=true" alt="Automatic icon contrast and outline on the world map" width="500" height="357" />
+    <img style="border-color: #879aab; height: auto; max-width: 100%; border-radius: 4px; margin: 0 auto;" src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/legacy/wng_2.1.0_playerIcon.gif?raw=true" alt="Player icon rendering above waypoint markers" width="635" height="357" />
   </div>
 </div>
 
 <div style="background: #e8f3e8; border: 1px solid #b9d5b9; border-radius: 8px; color: #223022; padding: 20px 24px; margin-bottom: 14px;">
-  <table style="width: 100%; border-collapse: collapse; border: none;">
-    <tr>
-      <!-- Lewa kolumna: badge + nagłówek + tekst + mały GIF -->
-      <td style="width: 38%; vertical-align: top; padding-right: 24px; border: none;">
-        <p style="margin: 0 0 7px 0;">
-          <span style="background: #477a49; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 12px; font-weight: bold; padding: 5px 9px;">COMING SOON IN 3.0.0</span>
-          <span style="background: #9a6a23; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 12px; font-weight: bold; padding: 5px 9px;">EXPERIMENTAL</span>
-        </p>
-        <h2 style="color: #315d33; margin: 0 0 16px 0;">Easy waypoint</h2>
-        <p style="font-size: 15px; line-height: 1.55; margin: 0 0 12px 0;">
-          Look at a block or creature and press <strong>V</strong>. The mod identifies the target based on its technical data, and fills in its name, icon, and color based on previously saved waypoints. When a target is encountered for the first time, you control its icon and color.
-        </p>
-        <div style="background: #ffffff; border-left: 4px solid #477a49; border-radius: 4px; margin: 12px 0; padding: 12px 15px;">
-          <p style="margin: 0 0 6px 0;"><strong>Ctrl + RPM</strong> - create a waypoint with automatic suggestion.</p>
-          <p style="margin: 0 0 6px 0;"><strong>V</strong> - open the editor without automatic suggestion.</p>
-          <p style="margin: 0;"><strong>Ctrl + Shift + V</strong> - open the mod configuration window.</p>
-        </div>
-        <p style="line-height: 1.55; margin: 0 0 14px 0;">
-          Suggestions are designed to work with content from other mods without requiring a hard-coded list.
-        </p>
-        <img
-          style="display: block; width: 100%; height: auto; border-radius: 4px;"
-          src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/legacy/other_mods.gif?raw=true"
-          alt="Automatic waypoint suggestion for a targeted object"
-        />
-      </td>
-
-      <!-- Prawa kolumna: teraz wyśrodkowana względem CAŁEGO pudełka -->
-      <td style="width: 62%; vertical-align: middle; text-align: center; border: none;">
-        <img
-          style="display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 4px;"
-          src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/Waypoints%20NextGen%203.0.0.gif?raw=true"
-          alt="Smart waypoint suggestions"
-        />
-      </td>
-    </tr>
+  <table style="width: 100%; border-collapse: collapse; border: medium; height: 575.15px;">
+    <tbody>
+      <tr style="height: 575.15px;">
+        <td style="width: 38%; vertical-align: top; padding-right: 24px; border: medium; height: 575.15px;">
+          <p style="margin: 0 0 7px 0;">
+            <span style="background: #477a49; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 12px; font-weight: bold; padding: 5px 9px;">COMING SOON IN 3.0.0</span>
+            <span style="background: #9a6a23; border-radius: 4px; color: #ffffff; display: inline-block; font-size: 12px; font-weight: bold; padding: 5px 9px;">EXPERIMENTAL</span>
+          </p>
+          <h2 style="color: #315d33; margin: 0 0 16px 0;">Easy waypoint</h2>
+          <p style="font-size: 15px; line-height: 1.55; margin: 0 0 12px 0;">Look at a block or creature and press <strong>V</strong>. The mod identifies the target based on its technical data, and fills in its name, icon, and color based on previously saved waypoints. When a target is encountered for the first time, you control its icon and color.</p>
+          <div style="background: #ffffff; border-left: 4px solid #477a49; border-radius: 4px; margin: 12px 0; padding: 12px 15px;">
+            <p style="margin: 0 0 6px 0;"><strong>Ctrl + RPM</strong> - create a waypoint with automatic suggestion.</p>
+            <p style="margin: 0 0 6px 0;"><strong>V</strong> - open the editor without automatic suggestion.</p>
+            <p style="margin: 0;"><strong>Ctrl + Shift + V</strong> - open the mod configuration window.</p>
+          </div>
+          <p style="line-height: 1.55; margin: 0 0 14px 0;">Suggestions are designed to work with content from other mods without requiring a hard-coded list.</p>
+          <img style="display: block; width: 430px; height: 242px; border-radius: 4px; margin-left: auto; margin-right: auto;" src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/legacy/other_mods.gif?raw=true" alt="Automatic waypoint suggestion for a targeted object" />
+        </td>
+        <td style="width: 62%; vertical-align: middle; text-align: center; border: medium; height: 575.15px;">
+          <img style="display: block; width: 100%; height: auto; margin: 0 auto; border-radius: 4px;" src="https://github.com/iSanax/Waypoints-NextGen-Page/blob/main/public/gif/Waypoints%20NextGen%203.0.0.gif?raw=true" alt="Smart waypoint suggestions" />
+        </td>
+      </tr>
+    </tbody>
   </table>
 </div>
 
@@ -110,6 +102,14 @@
   <div class="spoiler">
     <div class="spoiler-toggle" style="text-align: left;">Recent update highlights</div>
     <div class="spoiler-text">
+      <h3 style="text-align: left;">2.2.3</h3>
+      <ul>
+        <li style="text-align: left;">Fixed a crash when placing a waypoint before opening the map or minimap.</li>
+      </ul>
+      <h3 style="text-align: left;">2.2.2</h3>
+      <ul>
+        <li style="text-align: left;">Fixed the saving of the most recently created waypoint for "Add waypoint (Manual)".</li>
+      </ul>
       <h3 style="text-align: left;">2.2.1</h3>
       <ul>
         <li style="text-align: left;">Fixed minimum values ​​for sliders in the configuration.</li>
